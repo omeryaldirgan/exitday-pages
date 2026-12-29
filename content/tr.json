@@ -1,0 +1,73 @@
+{
+ "offer": "Bu sayfayı Türkçe oku",
+ "nav": {"features": "Özellikler", "price": "Fiyat", "support": "Destek", "privacy": "Gizlilik", "language": "Dil", "skip": "İçeriğe geç", "menu": "Ana menü", "foot": "Alt menü"},
+ "store": {"get": "App Store’dan indir", "soon": "Yakında App Store’da", "needs": "iOS 17 ve sonrası yüklü iPhone için"},
+ "home": {
+  "title": "ExitDay: iPhone için Schengen 90/180 gün sayacı",
+  "desc": "Schengen günlerini sayan ve son çıkış gününü söyleyen iPhone uygulaması. Hesaplama, planlama ve hatırlatmalar ücretsiz.",
+  "h1": "Son çıkış gününü bil.",
+  "lead": "Schengen bölgesinde her 180 günde en fazla 90 gün kalabilirsin. ExitDay hesabı yapar, sana tek bir tarih verir.",
+  "points": ["Hesaplama ve planlama ücretsiz", "Hesap açmak yok", "İnternetsiz çalışır"],
+  "alt": {"summary": "ExitDay özet ekranı: 29 gün kaldı, son çıkış 24 Ocak", "plan": "Planlama ekranı: 45 günlük kalış 6 Ocak ile 19 Şubat arasına sığıyor", "photos": "Fotoğraflardan bulunan dört seyahat: Almanya, Fransa, İtalya ve İspanya", "count": "İçeride geçen her günün işaretli olduğu takvim", "dates": "Kesin tarihler ekranı: gidebilirsin, 13 gün boş kalıyor"},
+  "rule": {
+   "title": "Kural, tek resimde",
+   "text": "Her çizgi son 180 günün biri. Sarı çizgiler Schengen’de geçen günler. Burada toplamı 75, yani 15 gün kalmış.",
+   "alt": "180 gün için 180 çizgi. 21, 25, 18 ve 11 günlük dört kalış işaretli.",
+   "legend": ["İçeride: 75 gün", "Dışarıda", "Bugün"],
+   "points": [
+    ["Pencere kayar", "Yarın resim bir çizgi kayar, en eski gün dışarıda kalır."],
+    ["Günler geri gelir", "Kullandığın bir gün 180 gün sonra geri döner. ExitDay hangi gün olduğunu gösterir."],
+    ["İki uç da sayılır", "Giriş günü de çıkış günü de tam gün sayılır."]]
+  },
+  "features": {
+   "title": "Sınırdaki soruya hazır ol",
+   "plan": ["Bilet almadan önce dene", "Ne kadar kalmak istediğini seç, ExitDay en erken tarihi bulsun. Ya da kesin tarihleri gir, sığıp sığmadığını gör.", ["Planladığın seyahatler de hesaba girer", "Çıkmadan iki hafta, bir hafta, üç gün ve bir gün önce hatırlatır"]],
+   "photos": ["Eski seyahatlerini fotoğraflarından bul", "ExitDay fotoğraflarının tarihine ve konumuna bakıp seyahatlerini önerir. Ülkeyi iPhone’unda, internetsiz bulur.", ["Fotoğrafların hiçbir yere gönderilmez", "Tarih kesin değilse bunu söyler ve temkinli tarafa göre sayar"]],
+   "count": ["Hesabın nasıl yapıldığını gör", "Takvimi aç, bir güne dokun. O gün nerede olduğunu ve günün ne zaman geri geleceğini görürsün.", ["Bütün kalışları ve hesabı PDF olarak paylaş", "Kalan günün ana ekranında ve kilit ekranında dursun"]]
+  },
+  "price": {
+   "title": "Bir kez öde ya da hiç ödeme",
+   "lead": "Abonelik yok.",
+   "free": ["Ücretsiz", "Saymak için gereken her şey", ["Kalan gün ve son çıkış günü", "Süreye ya da kesin tarihe göre planlama", "Sayılan her günün takvimi", "Çıkış gününden önce hatırlatma", "Kendi iCloud’unda yedek", "45 dil"]],
+   "pro": ["ExitDay Pro", "Tek seferlik satın alma", ["Fotoğraflarından seyahatler", "Göstermeye ya da göndermeye hazır PDF raporu", "Ana ekran ve kilit ekranı widget’ları"]]
+  },
+  "privacy": {"title": "Nereye gittiğin sende kalır", "text": "ExitDay’de hesap, reklam ve sunucu yok. Seyahatlerin iPhone’unda, istersen kendi iCloud’unda durur. Biz göremeyiz.", "link": "Gizlilik politikasını oku"},
+  "note": {"title": "Bilmende fayda var", "text": "ExitDay bir hesap yardımcısıdır, hukuki tavsiye değildir. Kararı sınır görevlisi verir; vizen daha az gün tanıyor olabilir. Oturum izni ve uzun süreli vizede kurallar farklıdır."},
+  "end": "Tek bir tarih. Parmak hesabı yok."
+ },
+ "support": {
+  "title": "Destek: ExitDay", "desc": "Schengen gün hesabı, fotoğraftan seyahatler, yedekleme ve ExitDay Pro hakkında yanıtlar.", "h1": "Nasıl yardımcı olabiliriz?",
+  "lead": "Yanıtın burada olabilir. Yoksa bize yaz.",
+  "groups": [
+   ["Gün hesabı", [
+    ["counting", "Günler nasıl sayılıyor?", "Kalışın her günü için o gün ve önceki 179 gün içinde Schengen’de en fazla 90 gün olabilir. Giriş ve çıkış günleri de sayılır."],
+    ["countries", "Hangi ülkeler dahil?", "29 Schengen ülkesi. Kıbrıs ve İrlanda bunların arasında değil."],
+    ["one-trip", "Tek seyahatte birkaç ülkeye gittim. Ne girmeliyim?", "Kalışın tamamı için tek seyahat gir. Bir Schengen ülkesinden diğerine geçmek sayacı sıfırlamaz."],
+    ["other-days", "AB hesaplayıcısı farklı sayı gösteriyor. Neden?", "İkisinde de aynı seyahatlerin, giriş ve çıkış günleriyle birlikte olduğuna bak. Seyahatler aynı ama sayılar hâlâ farklıysa bize yaz."],
+    ["visa", "Vizem 90 günden az veriyor.", "O zaman sınırın vizendeki sayıdır. ExitDay 90/180 kuralını sayar, sonucu vizenle karşılaştır."]]],
+   ["Fotoğraftan seyahatler", [
+    ["range", "Neden gün aralığı gösteriyor?", "Bazı seyahatlerin ilk ya da son gününe yakın fotoğraf yoktur. Sen onaylayana kadar ExitDay aralık gösterir ve temkinli uca göre hesaplar."],
+    ["missing", "Bir seyahat eksik.", "Yalnızca konumu kayıtlı fotoğraflar okunabilir. Sadece seçili fotoğraflara izin verdiysen iPhone Ayarları’ndan tümüne izin ver ya da seyahati elle ekle."]]],
+   ["Yedek ve yeni iPhone", [
+    ["new-iphone", "Yeni iPhone aldım. Seyahatlerim nasıl gelir?", "Aynı Apple hesabıyla, iCloud açıkken ExitDay’i aç. Seyahatlerin kendiliğinden geri gelir. Birkaç dakika sürebilir."],
+    ["icloud", "iCloud kopyasını nasıl kapatırım?", "ExitDay’de Ayarlar’ı aç ve iCloud’a yedekle’yi kapat."]]],
+   ["ExitDay Pro", [
+    ["restore", "Pro’yu başka bir iPhone’da aldım.", "Aynı Apple hesabıyla ExitDay Ayarları’nda Satın almayı geri yükle’ye dokun."],
+    ["subscription", "Pro abonelik mi?", "Hayır. Bir kez ödersin."],
+    ["refund", "Nasıl iade alırım?", "Ödeme ve iadeleri Apple yürütür. reportaproblem.apple.com adresine gir ve ExitDay Pro’yu seç."]]]],
+  "contact": ["Hâlâ sorun mu var?", "Türkçe ya da İngilizce yaz.", "E-posta gönder"]
+ },
+ "privacy": {
+  "title": "Gizlilik: ExitDay", "desc": "ExitDay hiçbir veri toplamaz. Seyahatlerin ve fotoğrafların sende kalır.", "h1": "Gizlilik politikası", "updated": "iPhone için ExitDay. Son güncelleme: {date}.", "contents": "Bu sayfada",
+  "lead": "ExitDay hiçbir veri toplamaz. Hesap, reklam, kullanım ölçümü ya da bize ait bir sunucu yoktur. Seyahatlerin ve fotoğrafların bize hiç ulaşmaz.",
+  "sections": [
+   ["trips", "Seyahatlerin", "Ülkeler, tarihler ve ayarlar iPhone’unda saklanır. iCloud açıksa seyahatlerin kendi iCloud hesabına da kaydedilir ve yeni iPhone’unda geri gelir. Bu kopyayı senin için Apple saklar; biz göremeyiz. Uygulamanın ayarlarındaki iCloud’a yedekle’den kapatabilirsin."],
+   ["delete", "Verilerini silme", "Tüm seyahatleri sil dediğinde hem iPhone’undan hem iCloud’dan silinirler. Yalnızca uygulamayı silmek iCloud kopyasını kaldırmaz."],
+   ["photos", "Fotoğrafların", "Seyahat aramasını istersen ExitDay fotoğraflarının tarihini ve konumunu okur. Ülkeyi iPhone’unda, internetsiz bulur. Görüntüler, tarihler ve konumlar hiçbir yere gönderilmez. Fotoğraf erişimini iPhone Ayarları’ndan istediğin zaman değiştirebilirsin."],
+   ["purchases", "Satın alma", "ExitDay Pro ödemesini Apple yürütür. Adın ya da ödeme bilgilerin bize ulaşmaz."],
+   ["reports", "Raporlar", "PDF raporu yalnızca sen paylaşırsan iPhone’undan çıkar."],
+   ["site", "Bu web sitesi", "Bu sayfalarda çerez ve kullanım ölçümü yok. Dili değiştirirsen tarayıcın seçimini hatırlar. Sayfaları GitHub barındırır; GitHub kendi gizlilik bildirimine göre IP adresi dahil ziyaretleri kaydedebilir."],
+   ["changes", "Değişiklikler", "Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz."],
+   ["contact", "İletişim", "Ömer Yaldırgan, {mail}. Bize yazarsan adresini yalnızca yanıt vermek için kullanırız."]]
+ }
+}

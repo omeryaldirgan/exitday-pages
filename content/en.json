@@ -1,0 +1,73 @@
+{
+ "offer": "Read this page in English",
+ "nav": {"features": "Features", "price": "Price", "support": "Support", "privacy": "Privacy", "language": "Language", "skip": "Skip to content", "menu": "Main menu", "foot": "Footer"},
+ "store": {"get": "Download on the App Store", "soon": "Coming soon to the App Store", "needs": "For iPhone with iOS 17 or later"},
+ "home": {
+  "title": "ExitDay: Schengen 90/180 day counter for iPhone",
+  "desc": "An iPhone app that counts your Schengen days and tells you your last day to leave. Counting, planning and reminders are free.",
+  "h1": "Know your last day to leave.",
+  "lead": "In the Schengen area you can stay 90 days in any 180. ExitDay does the counting and gives you one date.",
+  "points": ["Free to count and plan", "No account", "Works offline"],
+  "alt": {"summary": "ExitDay summary: 29 days left, leave by 24 January", "plan": "Plan screen: a 45-day stay fits from 6 January to 19 February", "photos": "Four trips found from photos: Germany, France, Italy and Spain", "count": "Calendar with every day spent inside marked", "dates": "Exact dates screen: you can go, 13 days stay free"},
+  "rule": {
+   "title": "The rule, in one picture",
+   "text": "Each line is one of the last 180 days. Amber lines are days inside the Schengen area. Here they add up to 75, so 15 are left.",
+   "alt": "180 lines for 180 days. Four stays of 21, 25, 18 and 11 days are marked.",
+   "legend": ["Inside: 75 days", "Outside", "Today"],
+   "points": [
+    ["The window moves", "Tomorrow the picture shifts by one line. The oldest day drops out."],
+    ["Days come back", "A day you used returns 180 days later. ExitDay shows you when."],
+    ["Both ends count", "The day you enter and the day you leave are both full days."]]
+  },
+  "features": {
+   "title": "Made for the question at the border",
+   "plan": ["Check before you book", "Choose how long you want to stay and ExitDay finds the earliest date. Or enter exact dates and see if they fit.", ["Planned trips are counted too", "Reminders two weeks, one week, three days and one day before you must leave"]],
+   "photos": ["Find past trips in your photos", "ExitDay reads the date and place of your photos and suggests your trips. The country is worked out on your iPhone, without internet.", ["Your photos are not sent anywhere", "When a date is uncertain, ExitDay says so and counts on the safe side"]],
+   "count": ["See how it was counted", "Open the calendar and tap a day. You see where you were and when that day comes back.", ["Share all stays and the full count as a PDF", "Keep the days left on your Home Screen and Lock Screen"]]
+  },
+  "price": {
+   "title": "Pay once, or not at all",
+   "lead": "There is no subscription.",
+   "free": ["Free", "Everything you need to count", ["Days left and your last day", "Planning by length or exact dates", "Calendar of every counted day", "Reminders before your exit day", "Backup in your own iCloud", "45 languages"]],
+   "pro": ["ExitDay Pro", "One-time purchase", ["Trips from your photos", "PDF report to show or send", "Home Screen and Lock Screen widgets"]]
+  },
+  "privacy": {"title": "Your trips are your business", "text": "ExitDay has no account, no ads and no server. Your trips stay on your iPhone and, if you want, in your own iCloud. We cannot see them.", "link": "Read the privacy policy"},
+  "note": {"title": "Good to know", "text": "ExitDay is a counting aid, not legal advice. Border officers decide, and your visa may allow fewer days. A residence permit or long-stay visa follows other rules."},
+  "end": "One date. No counting on your fingers."
+ },
+ "support": {
+  "title": "Support: ExitDay", "desc": "Answers about counting Schengen days, photo trips, backup and ExitDay Pro.", "h1": "How can we help?",
+  "lead": "Your answer may already be here. If not, write to us.",
+  "groups": [
+   ["Counting days", [
+    ["counting", "How are days counted?", "For every day of a stay, that day and the 179 days before it may hold at most 90 days inside the Schengen area. The entry day and the exit day both count."],
+    ["countries", "Which countries are included?", "The 29 Schengen countries. Cyprus and Ireland are not among them."],
+    ["one-trip", "I visited several countries on one trip. What do I enter?", "One trip for the whole stay. Crossing from one Schengen country to another does not restart the count."],
+    ["other-days", "The EU calculator shows a different number. Why?", "Check that both have the same trips, with entry and exit days included. If the trips match and the numbers still differ, write to us."],
+    ["visa", "My visa allows fewer than 90 days.", "Then the number on your visa is the limit. ExitDay counts the 90/180 rule, so compare its result with your visa."]]],
+   ["Trips from photos", [
+    ["range", "Why does it show a range of days?", "Some trips have no photo near the first or last day. Until you confirm those dates, ExitDay shows a range and plans with the cautious end."],
+    ["missing", "A trip is missing.", "Only photos with a saved place can be read. If you gave access to selected photos only, allow all photos in iPhone Settings, or add the trip by hand."]]],
+   ["Backup and new iPhone", [
+    ["new-iphone", "I have a new iPhone. How do I get my trips back?", "Use the same Apple Account with iCloud on and open ExitDay. Your trips come back by themselves. This can take a few minutes."],
+    ["icloud", "How do I turn off the iCloud copy?", "Open Settings in ExitDay and turn off Back up to iCloud."]]],
+   ["ExitDay Pro", [
+    ["restore", "I bought Pro on another iPhone.", "Open Settings in ExitDay and tap Restore purchase, with the same Apple Account."],
+    ["subscription", "Is Pro a subscription?", "No. You pay once."],
+    ["refund", "How do I get a refund?", "Apple handles payments and refunds. Go to reportaproblem.apple.com and choose ExitDay Pro."]]]],
+  "contact": ["Still have a question?", "Write in English or Turkish.", "Send an e-mail"]
+ },
+ "privacy": {
+  "title": "Privacy: ExitDay", "desc": "ExitDay does not collect any data. Your trips and photos stay with you.", "h1": "Privacy policy", "updated": "ExitDay for iPhone. Last updated {date}.", "contents": "On this page",
+  "lead": "ExitDay does not collect any data. There is no account, no advertising, no analytics and no server of ours. We never receive your trips or photos.",
+  "sections": [
+   ["trips", "Your trips", "Countries, dates and settings are stored on your iPhone. If iCloud is on, your trips are also saved in your own iCloud account, so they come back on a new iPhone. Apple stores that copy for you; we cannot see it. You can turn it off with Back up to iCloud in the app’s settings."],
+   ["delete", "Deleting your data", "Delete all trips removes them from your iPhone and from iCloud. Deleting the app alone does not remove the iCloud copy."],
+   ["photos", "Your photos", "If you ask ExitDay to look for trips, it reads the date and place of your photos. It works out the country on your iPhone, without internet. Pictures, dates and places are not sent anywhere. You can change photo access in iPhone Settings at any time."],
+   ["purchases", "Purchases", "Apple handles the ExitDay Pro purchase. We do not receive your name or payment details."],
+   ["reports", "Reports", "A PDF report leaves your iPhone only when you share it yourself."],
+   ["site", "This website", "These pages use no cookies and no analytics. If you change the language, your browser remembers it. The pages are hosted by GitHub, which may log visits, including IP addresses, under its own privacy statement."],
+   ["changes", "Changes", "If this policy changes, we update this page and the date above."],
+   ["contact", "Contact", "Ömer Yaldırgan, {mail}. If you write to us, we use your address only to answer you."]]
+ }
+}
